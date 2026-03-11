@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PZKHKD4QKC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-PZKHKD4QKC');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Estilo css-->
+    <link rel="stylesheet" href="assets/css/layout.css ">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+
+    <!--Tipogrfias-->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+      <!-- Fontawesome Link for Icons-->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+
+     <!--JavaScript-->
+     <script src="assets/js/script.js" defer></script>
+    <title>Re Love Pets</title>
+
+</head>
+
+<!-------------------------------HEADER------------------------------------>
+ <header>
+    <div class="top-bar">
+         <div class="top-bar-content">
+
+    <div class="logo"> <a href="index.html">
+        <img src="assets/images/logo.png" alt="logo"></a>
+    </div>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Buscar..." aria-label="Buscar productos">
+    </div>
+
+    <div class="user-actions">
+        <a href="#">Crear cuenta</a>
+        <a href="#">Ingresar</a>
+        <a href="#"><img src="assets/images/favoritos.png" alt="favoritos"></a>
+        <a href="#"><img src="assets/images/carrito.png" alt="Carrito"></a>
+    </div>
+</div>
+    </div>
+ 
+<!-------------------------------NAV BAR PRINCIPAL------------------------------------>
+        <nav class="nav-bar">
+            <ul>
+
+                <div class="dropdown">
+                    <li class="dropbtn">Mascotas</li>
+                    <div class="dropdown-content">
+                        <a href="#">Perros</a>
+                        <a href="#">Gatos</a>
+                        <a href="#">Ave</a>
+                        <a href="#">Conejo</a>
+                        <a href="#">Roedor</a>
+                        <a href="#">Pez</a>
+                        <a href="#">Reptil</a>
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <li class="dropbtn">Categorias</li>
+                    <div class="dropdown-content">
+                        <a href="#">Alimento</a>
+                        <a href="#">Productos de Higiene</a>
+                        <a href="#">Platos y bebederos</a>
+                        <a href="#">Correas y árnes</a>
+                        <a href="#">Camas</a>
+                        <a href="transportadora.html">Transportadoras</a>
+                        <a href="#">Juguetes</a>
+                        <a href="#">Accesorios</a>
+                        <a href="#">Premios o Snacks</a>
+                        <a href="#">Ropa</a>
+                        <a href="#">Suplementos</a>
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <li class="dropbtn">Vender</li>
+                    <div class="dropdown-content">
+                        <a href="#">Crear cuenta</a>
+                        <a href="registroproducto.html">Publicar producto</a>
+                        <a href="#">Formulario</a>
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <li class="dropbtn">Servicio al cliente</li>
+                    <div class="dropdown-content">
+                        <a href="#">Envíos y entregas</a>
+                        <a href="#">Devoluciones y reembolsos</a>
+                        <a href="#">Administrar tu cuenta</a>
+                        <a href="#">Seguridad y privacidad</a>
+                        <a href="#">Método de pago</a>
+                        <a href="#">Identificar y reportar estafa</a>
+                    </div>
+                </div>
+            </ul>
+        </nav>
+    </header>
+
+<body class="home">
+    <!--Semantica-->
+<div itemscope itemtype="https://vanncreative.com/">
+  <meta itemprop="name" content="Re Love Pets">
+  <meta itemprop="email" content="redog@gmail.com">
+ <meta itemprop="description" content="Tienda de segunda mano para dueños de mascotas">
+ <meta itemprop="logo" content="https://vanncreative.com/logo.png">
+</div>
+  
+<!-------------------------------BANNER PRINCIPAL------------------------------------>
+   <div class="slideshow-container">
+  <div class="mySlides fade">
+    <img itemprop="image" src="assets/images/banner1.jpg" alt="Banner">
+  </div>
+
+  <div class="mySlides fade">
+    <img itemprop="image" src="assets/images/banner2.jpg" alt="Banner">
+  </div>
+
+  <div class="mySlides fade">
+    <img itemprop="image" src="assets/images/banner3.jpg" alt="Banner">
+  </div>
+
+   <div class="mySlides fade">
+    <img itemprop="image" src="assets/images/banner4.jpg" alt="Banner">
+  </div>
+
+  <!-- Next and previous buttons -->
+  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+
+<!-- The dots/circles -->
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span>
+  <span class="dot" onclick="currentSlide(2)"></span>
+  <span class="dot" onclick="currentSlide(3)"></span>
+  <span class="dot" onclick="currentSlide(4)"></span>
+</div>
+
+
+<!-------------------------------NAV BAR SECUNDARIO------------------------------------>
+      <div class="title-content">
+        <h2>¿Para quién compras hoy?</h2>
+    </div>
+    <div class="wrapper">
+        <i id="left" class="fa-solid fa-angle-left"></i>
+        <ul class="carousel">
+            <li class="card">
+                <div class="img"><img src="assets/images/perro.png" alt="perro"></div>
+                <p>Perro</p>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="assets/images/gato.png" alt="gato"></div>
+                <p>Gato</p>
+                
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="assets/images/ave.png" alt="ave"></div>
+                <p>Ave</p>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="assets/images/conejo.png" alt="conejo"></div>
+                <p>Conejo</p>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="assets/images/roedor.png" alt="roedor"></div>
+                <p>Roedor</p>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="assets/images/pez.png" alt="pez"></div>
+                <p>Pez</p>
+            </li>
+
+            <li class="card">
+                <div class="img"><img src="assets/images/reptil.png" alt="reptil"></div>
+                <p>Reptil</p>
+            </li>
+        </ul>
+        <i id="right" class="fa-solid fa-angle-right"></i>
+    </div>
+
+   <!--------------------------------------Contenedor Productos----------------------------------->
+    <div class="title-content">
+        <h2>Productos Recientes</h2>
+    </div>
+    
+    <div class="wrapper-product">
+        <i id="left" class="fa-solid fa-angle-left"></i>
+        <ul class="carousel">
+
+            <li class="card-product">
+                <div class="img"><img src="assets/images/producto1.jpg" alt="producto1"></div>
+                <p>Mochila para gato</p>
+                <h2>$250.00</h2>
+            </li>
+
+             <li class="card-product">
+                <div class="img"><img src="assets/images/producto2.jpg" alt="producto2"></div>
+                <p>Shampoo para perro</p>
+                <h2>$250.00</h2>
+            </li>
+
+             <li class="card-product">
+                <div class="img"><img src="assets/images/producto3.jpg" alt="producto3"></div>
+                <p>Correa rosa</p>
+                <h2>$250.00</h2>
+            </li>
+
+             <li class="card-product">
+                <div class="img"><img src="assets/images/producto4.jpg" alt="producto4"></div>
+                <p>Cepillo para perro</p>
+                <h2>$250.00</h2>
+            </li>
+
+             <li class="card-product">
+                <div class="img"><img src="assets/images/producto5.jpg" alt="producto5"></div>
+                <p>Cepillo para gato</p>
+                <h2>$250.00</h2>
+            </li>
+
+             <li class="card-product">
+                <div class="img"><img src="assets/images/producto6.jpg" alt="producto6"></div>
+                <p>Pecera</p>
+                <h2>$250.00</h2>
+            </li>
+
+             <li class="card-product">
+                <div class="img"><img src="assets/images/producto7.jpg" alt="producto7"></div>
+                <p>Sueter para gato</p>
+                <h2>$250.00</h2>
+            </li>
+
+             <li class="card-product">
+                <div class="img"><img src="assets/images/producto8.jpg" alt="producto8"></div>
+                <p>Jaula para ave</p>
+                <h2>$250.00</h2>
+            </li>
+
+             <li class="card-product">
+                <div class="img"><img src="assets/images/producto9.jpg" alt="producto9"></div>
+                <p>Arenero para gato</p>
+                <h2>$250.00</h2>
+            </li>
+
+             <li class="card-product">
+                <div class="img"><img src="assets/images/producto10.jpg" alt="producto10"></div>
+                <p>Cama para perro</p>
+                <h2>$250.00</h2>
+            </li>
+           
+        </ul>
+        <i id="right" class="fa-solid fa-angle-right"></i>
+    </div>
+
+   <!--Pasos-->
+
+   <div class="title-content">
+        <h2>¿Cómo funciona?</h2>
+    </div>
+   <div class="contenedor-card">
+    <div class="cont-card">
+
+        <div class="number">
+        <img src="assets/images/img14.png" alt="number1">
+    </div>
+
+    <div class="icon">
+        <img src="assets/images/profile.gif" alt="profile">
+    </div>
+
+    <div class="text-pasos">
+        <p>Registrate o inicia seción</p>
+        <p>en tu cuenta</p>
+    </div>
+    </div>
+
+    <div class="cont-card">
+         <div class="number">
+        <img src="assets/images/img15.png" alt="">
+    </div>
+
+    <div class="icon">
+        <img src="assets/images/click.gif" alt="clic">
+    </div>
+
+    <div class="text-pasos">
+        <p>Registra tu producto haciendo clic en vender</p>
+    </div>
+    </div>
+
+    <div class="cont-card">
+        <div class="number">
+        <img src="assets/images/img16.png" alt="">
+    </div>
+
+    <div class="icon">
+        <img src="assets/images/publicacion.gif" alt="publicacion">
+    </div>
+
+    <div class="text-pasos">
+        <p>Publica tu producto</p>
+    </div>
+    </div>
+
+   </div>
+
+  <!---------------------------------------testimonios---------------------------------------->
+   <div class="title-content">
+        <h2>Testimonios</h2>
+    </div>
+   <div class="contenedor-tarjetas">
+    <div class="card-testimonio">
+  <div class="card-header">
+    <img class="perfil" src="assets/images/perfil1.jpg" alt="Perfil">
+    <h3 class="nombre">Ana Reyes</h3>
+  </div>
+
+  <div class="card-image">
+    <img  src="assets/images/img19.jpg" alt="Imagen central">
+  </div>
+
+  <div class="card-text">
+    <p>Encontré un rascador para mi gato a mitad de precio y en perfecto estado. ¡A mi michi le encantó!</p>
+  </div>
+</div>
+
+ <div class="card-testimonio">
+  <div class="card-header">
+    <img class="perfil" src="assets/images/perfil2.jpg" alt="Perfil">
+    <h3 class="nombre">Luis Martinez</h3>
+  </div>
+
+  <div class="card-image">
+    <img src="assets/images/img6.jpg" alt="Imagen central">
+  </div>
+
+  <div class="card-text">
+    <p>Pude vender la camita de mi perro que ya no usaba. Fue fácil y rápido. ¡Ya quiero subir más cosas!</p>
+  </div>
+</div>
+
+ <div class="card-testimonio">
+  <div class="card-header">
+    <img class="perfil" src="assets/images/perfil3.jpg" alt="Perfil">
+    <h3 class="nombre">Karen Perez</h3>
+  </div>
+
+  <div class="card-image">
+    <img src="assets/images/img7.jpg" alt="Imagen central">
+  </div>
+
+  <div class="card-text">
+    <p>Compré un transportador casi nuevo para mi gato y me ahorré más de la mitad del precio. Me lo entregaron 
+en buen estado</p>
+  </div>
+</div>
+   </div>
+   
+
+
+   <!--Banner segundo-->
+    <div class="banner-img">
+    <img src="assets/images/banner6.jpg" alt="banner">
+    <button class="button">Registrate</button>
+   </div>
+   
+
+   <!--Texto-->
+   <div class="title-content">
+    <h2>Un espacio para cuidar a nuestras mascotas y al planeta juntos</h2>
+   </div>
+
+</body>
+
+<!-------------------------------------------FOOTER---------------------------------------------->
+<footer>
+    <div class="contenedor-footer">
+
+        <!--Redes Sociales-->
+        <div class="cont-1">
+            <p class="sub-titulos">Siguenos en nuestras redes</p>
+            <a href="#"><img src="assets/images/instagram.png" alt="instagram"></a>
+            <a href="#"><img src="assets/images/facebook.png" alt="facebook"></a>
+        </div>
+
+         <!--Atención a clientes-->
+        <div class="cont-2">
+            <p class="sub-titulos">Atención a clientes</p>
+            <p class="text-2">Lunes a domingo de</p>
+            <p class="text-2">07:00 hrs a 08:00hrs</p>
+        
+     <div class="contacto">
+    <img src="assets/images/whatsapp.png" alt="whatsapp">
+    <p class="text-2">124 354 6554</p>
+</div>
+
+<div class="contacto">
+    <img src="assets/images/gmail.png" alt="gmail">
+    <p class="text-2">redog@gmail.com</p>
+</div>
+</div>
+
+<!--Servicio al cliente-->
+        <div class="cont-3">
+            <p class="sub-titulos">Servicio al cliente</p>
+            <ul>
+                <li class="text-3">Administrar tu cuenta</li>
+                <li class="text-3">Envíos y entregas</li>
+                <li class="text-3">Devoluciones y reembolsos</li>
+                <li class="text-3">Seguridad y Privacidad</li>
+                <li class="text-3">Método de pago</li>
+                <li class="text-3">Identificar y reportar estafa</li>
+            </ul>
+        </div>
+
+
+        <!--Metodos de pago-->
+        <div class="cont-4">
+            <p class="sub-titulos">Metodos de pago</p>
+            <img src="assets/images/pago.png" alt="metodos de pago">
+        </div>
+    </div>
+
+    <div class="redog">&copy; ReDog 2025</div>
+</footer>
+</html>

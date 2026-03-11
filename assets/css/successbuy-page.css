@@ -1,0 +1,25 @@
+/* ============================ PÁGINA DE COMPRA EXITOSA DESKTOP============================ */
+/*contenido pagina*/
+.final-buying .content-page{
+  margin: 10% 10% 20% 10%;
+}
+
+.final-buying h1{
+    font-size: 2em;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+}
+
+/*boton*/
+.final-buying .button{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.final-buying .button-home{
+  display: inline-flex;
+  font-size: 1em;
+  font-weight: 600;                     
+}

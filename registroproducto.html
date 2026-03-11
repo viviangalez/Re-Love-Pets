@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PZKHKD4QKC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-PZKHKD4QKC');
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Estilo css-->
+    <link rel="stylesheet" href="assets/css/style.css ">
+
+    <!--Tipogrfias-->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+      <!-- Fontawesome Link for Icons-->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+
+    <title>Re Love Pets</title>
+
+</head>
+
+<!-------------------------------HEADER------------------------------------>
+ <header>
+        <div class="top-bar">
+            <div class="top-bar-content">
+                 <div class="logo"><a href="index.html"><img src="assets/images/logo.png" alt="logo"></a></div>
+            <div class="container">
+                <input type="text" placeholder="Buscar...">
+            </div>
+            <a href="">Crear cuenta</a>
+            <a href="">Ingresar</a>
+            <a href=""><img src="assets/images/favoritos.png" alt="favoritos"></a>
+            <a href=""><img src="assets/images/carrito.png" alt="Carrito"></a>
+        </div>
+            </div>
+           
+<!-------------------------------NAV BAR PRINCIPAL------------------------------------>
+        <nav class="nav-bar">
+            <ul>
+
+                <div class="dropdown">
+                    <li class="dropbtn">Mascotas</li>
+                    <div class="dropdown-content">
+                        <a href="#">Perros</a>
+                        <a href="#">Gatos</a>
+                        <a href="#">Ave</a>
+                        <a href="#">Conejo</a>
+                        <a href="#">Roedor</a>
+                        <a href="#">Pez</a>
+                        <a href="#">Reptil</a>
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <li class="dropbtn">Categorias</li>
+                    <div class="dropdown-content">
+                        <a href="#">Alimento</a>
+                        <a href="#">Productos de Higiene</a>
+                        <a href="#">Platos y bebederos</a>
+                        <a href="#">Correas y árnes</a>
+                        <a href="#">Camas</a>
+                        <a href="transportadora.html">Transportadoras</a>
+                        <a href="#">Juguetes</a>
+                        <a href="#">Accesorios</a>
+                        <a href="#">Premios o Snacks</a>
+                        <a href="#">Ropa</a>
+                        <a href="#">Suplementos</a>
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <li class="dropbtn">Vender</li>
+                    <div class="dropdown-content">
+                        <a href="#">Crear cuenta</a>
+                        <a href="registroproducto.html">Publicar producto</a>
+                        <a href="#">Formulario</a>
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <li class="dropbtn">Servicio al cliente</li>
+                    <div class="dropdown-content">
+                        <a href="#">Envíos y entregas</a>
+                        <a href="#">Devoluciones y reembolsos</a>
+                        <a href="#">Administrar tu cuenta</a>
+                        <a href="#">Seguridad y privacidad</a>
+                        <a href="#">Método de pago</a>
+                        <a href="#">Identificar y reportar estafa</a>
+                    </div>
+                </div>
+            </ul>
+        </nav>
+    </header>
+
+<body class="registro-producto">
+     <!--------------------------------------BREADCRUMB------------------------------------------->
+    <ul class="breadcrumb">
+  <li><a href="index.html">Inicio</a></li>
+  <li>Registro</li>
+</ul>
+   
+<!--------------------------------REGISTRO DE PRODUCTO------------------------------------>
+
+<div class="contenedor-registro">
+
+    <!--Registra tu producto--> 
+    <h4 class="mb-3">Registra tu producto</h4> 
+    <div class="contenedor-de-datos">
+         <div class="contenedor-datos">
+        <!--titulo-->
+        <div class="col-md-7 col-lg-8"> 
+        <label for="title" class="form-label">Titulo</label> 
+        <input type="text" class="form-control" ></div> 
+
+        <!--Descripción-->
+        <div><label for="description" class="form-label">Descripción</label> 
+     <input type="text" class="form-control"></div>
+      
+
+     <!--contenedor de marca y precio-->
+     <div class="cont-m-p">
+              <!--Marca-->
+        <div><label for="marca" class="form-label">Marca</label>
+    <input type="text" class="form-control">  
+        </div>
+  
+    
+    <!--Precio-->
+    <div>
+        <label for="email" class="form-label">Precio</label> 
+    <input type="text"  class="form-control">  
+    </div>
+    
+     </div>
+  
+    <!--Dirección-->
+    <div>
+        <label for="address" class="form-label">Dirección</label> 
+        <input type="text" class="form-control"> 
+    </div>
+</div> 
+
+     <div class="img"><img src="">
+        <h5>Agrega aquí tus fotos</h5>
+    </div>
+    </div>
+   
+
+    <!--contenedor de forma de pago-->
+    <div class="payment-method">
+        <!--Forma de entrega-->
+<div>
+    <h4 class="mb-3">Forma de entrega</h4> 
+<div class="form-check">
+    <input type="checkbox" class="form-check-input" id="same-address"> 
+    <label class="form-check-label" for="same-address">Lugar publico</label> 
+</div>
+
+<div class="form-check"> 
+    <input type="checkbox" class="form-check-input" id="save-info"> 
+    <label class="form-check-label" for="save-info">Entrega a domicilio</label>
+</div>
+</div>
+
+
+<!--Forma de pago-->
+ 
+ <div>
+    <h4 class="mb-3">Forma de pago</h4>
+      <div class="form-check"> 
+        <input id="credit" name="paymentMethod" type="radio" class="form-check-input"> 
+        <label class="form-check-label" for="credit">Efectivo</label> 
+    </div> 
+
+<div class="form-check"> 
+    <input id="debit" name="paymentMethod" type="radio" class="form-check-input"> 
+    <label class="form-check-label" for="debit">Targeta de débito</label> 
+</div> 
+
+    <div class="form-check"> 
+        <input id="paypal" name="paymentMethod" type="radio" class="form-check-input"> 
+        <label class="form-check-label" for="paypal">Trajeta de credito</label> 
+    </div> 
+ </div>
+    </div>
+
+<!--Boton-->
+<!-- Botón que abre el modal -->
+<button id="myBtn">Publicar producto</button>
+
+<!-- El Modal -->
+<div id="myModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <p>¿Estás seguro que deseas publicar tu producto?</p>
+    <div class="modal-buttons">
+      <button id="confirmBtn">Sí</button>
+      <button id="cancelBtn">No</button>
+    </div>
+  </div>
+</div> 
+
+</div>
+
+ <script src="assets/js/script.js"></script>
+</body>
+
+
+<!-------------------------------------------FOOTER---------------------------------------------->
+<footer>
+    <div class="contenedor-footer">
+        <div class="cont-1">
+            <p class="sub-titulos">Siguenos en nuestras redes</p>
+            <img src="assets/images/instagram.png" alt="instagram">
+            <img src="assets/images/facebook.png" alt="facebook">
+        </div>
+
+        <div class="cont-2">
+            <p class="sub-titulos">Atención a clientes</p>
+            <p class="text-2">Horario de atención:</p>
+            <p class="text-2">Lunes a domingo de</p>
+            <p class="text-2">07:00 hrs a 08:00hrs</p>
+            
+             <div class="contacto">
+             <img src="assets/images/whatsapp.png" alt="whatsapp">
+             <p class="text-2">124 354 6554</p>
+             </div>
+
+         <div class="contacto">
+         <img src="assets/images/gmail.png" alt="gmail">
+         <p class="text-2">redog@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="cont-3">
+            <p class="sub-titulos">Servicio al cliente</p>
+            <p class="text-3">Administrar tu cuenta</p>
+            <p class="text-3">Envíos y entregas</p>
+            <p class="text-3">Devoluciones y reembolsos</p>
+            <p class="text-3">Seguridad y Privacidad</p>
+            <p class="text-3">Método de pago</p>
+            <p class="text-3">Identificar y reportar estáfa</p>
+        </div>
+
+        <div class="cont-4">
+            <p class="sub-titulos">Metodos de pago</p>
+            <img src="assets/images/pago.png" alt="metodos de pago">
+        </div>
+    </div>
+
+    <div class="redog">©ReDog2025</div>
+</footer>
+</html>

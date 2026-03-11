@@ -1,0 +1,101 @@
+/* ============================ PÁGINA DE REGISTRO DE PRODUCTO ============================ */
+/*Registro de producto*/
+.registro-producto .contenedor-registro{
+  margin: 0;
+  padding: 1% 12% 5%;
+}
+.registro-producto  .contenedor-de-datos{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.registro-producto .cont-m-p{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.registro-producto .payment-method{
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  padding: 40px 0px 40px 0px;
+}
+
+ /* Estilos del botón principal */
+  #myBtn {
+    display: flex;
+    padding: 12px 25px;
+    font-size: 1em;
+    border-radius: 30px;
+    background-color: #003F5C;
+    color: white;
+    border: none;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    width: fit-content;
+  }
+
+  #myBtn:hover {
+    background-color: #8CC63F;
+  }
+
+  /* Modal */
+ .registro-producto .modal {
+    display: none; /* Oculto por defecto */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4); /* Fondo oscuro */
+  }
+
+  .registro-producto .modal-content {
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 12px;
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+    position: relative;
+  }
+
+  .registro-producto .close {
+    color: #aaa;
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+.registro-producto .close:hover,
+.registro-producto .close:focus {
+    color: black;
+}
+
+  .registro-producto .modal-buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .registro-producto .modal-buttons button {
+    padding: 10px 20px;
+    font-size: 1em;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: #003F5C;
+    color: white;
+  }
+
+  .registro-producto .modal-buttons button:hover {
+    background-color: #8CC63F;
+  }

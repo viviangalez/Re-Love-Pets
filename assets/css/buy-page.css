@@ -1,0 +1,94 @@
+/* ============================== PÁGINA PARA REALIZAR LA COMPRA DESKTOP ================================= */
+/*Contenedor producto*/
+.buy-page .contenedor-contenido{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 80%;
+    justify-content: center;
+    padding: 20px 150px;
+    gap: 50px;
+}
+
+.buy-page .img-product img{
+    width: 100%;
+}
+
+.buy-page .product{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.buy-page .cont-pedido{
+    display: grid;
+    width: 100%;
+    
+}
+
+.buy-page .cont-payment{
+    border: 2px solid #01447e;
+    margin: 0;
+    padding: 0px 30px;
+    height: 45%;
+}
+
+.buy-page .group{
+  display: flex;
+  align-items: center;
+  gap: 200px;
+}
+
+.buy-page h2{
+    font-size: 1.8em;
+}
+
+.buy-page .contenedor-datos-one h4{
+    margin: 0;
+    padding: 10px;
+}
+
+.buy-page .iva {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 30px;
+  color: gray;
+}
+
+/*radio boton*/
+.buy-page fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+/*botones*/
+.buy-page .cont-button-buy{
+    display: flex;
+    justify-content: center;
+}
+
+.buy-page .button-buy{
+  padding: 12px 40px;
+  font-size: 1em;
+  border-radius: 30px;
+  background-color: #003F5C;
+  color: white;
+  border: none;
+  font-weight: 600;                     
+  cursor: pointer;
+  text-decoration: none;
+}
+
+
+
+.buy-page .button-cancel{
+  padding: 10px 25px;
+  font-size: 1em;
+  border-radius: 30px;
+  background-color: #003F5C;
+  color: white;
+  border: none;
+  font-weight: 600;                     
+  cursor: pointer;
+  text-decoration: none;
+}

@@ -1,0 +1,66 @@
+/* ============================== PÁGINA DONDE SE MUESTRA LAS CARACTERISTICAS DE PRODUCTO DESKTOP ================================= */
+/*producto*/
+.transportadora-tres .contenedor-producto{ 
+  width: 800px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 100px;
+  margin: 0 auto; 
+}
+    
+.transportadora-tres .datos{
+    width: 400px;
+}
+
+.transportadora-tres h6{
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.transportadora-tres h4{
+    margin: 0;
+    padding: 30px 0px 5px 0px;
+}
+
+.transportadora-tres h3{
+    margin: 0;
+    font-size: 2em;
+}
+
+.transportadora-tres h2{
+display: inline-block
+}
+
+.transportadora-tres .datos-producto{
+    padding-top: 20px;
+}
+
+
+/*botones*/
+.transportadora-tres .button{
+  display: flex;
+  font-size: 1em;
+  font-weight: 600;                     
+}
+
+
+.transportadora-tres .button-back, .button-follow{
+  display: inline-flex;
+  font-size: 1em;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.transportadora-tres .contenedor-botones {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  width: 80%;
+  padding: 130px; 
+  padding-bottom: 30px;
+}
+
+.transportadora-tres .button-agregar{
+  display: flex;
+  justify-content: center;
+}
